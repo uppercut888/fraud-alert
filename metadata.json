@@ -1,0 +1,5 @@
+{
+  "name": "FraudGuard AI",
+  "description": "A robust fraud detection system using Gemini 2.5 Flash to analyze CSV transaction logs. Features automatic feature engineering and risk scoring.",
+  "requestFramePermissions": []
+}
